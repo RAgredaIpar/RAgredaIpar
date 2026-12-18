@@ -75,10 +75,4 @@
   <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RAgredaIpar&theme=nord_dark" width="48%" alt="Nord Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RAgredaIpar&theme=nord_dark" width="48%" alt="Nord Languages" />
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RAgredaIpar/RAgredaIpar/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RAgredaIpar/RAgredaIpar/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/RAgredaIpar/RAgredaIpar/output/github-contribution-grid-snake-dark.svg" width="98%" />
-  </picture>
 </div>
