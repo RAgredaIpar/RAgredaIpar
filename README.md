@@ -33,6 +33,8 @@
       <img src="https://img.shields.io/badge/Spring_Boot-2e3440?style=flat-square&logo=springboot&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/FastAPI-2e3440?style=flat-square&logo=fastapi&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Next.js-2e3440?style=flat-square&logo=nextdotjs&logoColor=88c0d0" />
+      <img src="https://img.shields.io/badge/React-2e3440?style=flat-square&logo=react&logoColor=88c0d0" />
+      <img src="https://img.shields.io/badge/Astro-2e3440?style=flat-square&logo=astro&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Angular-2e3440?style=flat-square&logo=angular&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Nuxt-2e3440?style=flat-square&logo=nuxt&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-2e3440?style=flat-square&logo=tailwindcss&logoColor=88c0d0" />
@@ -53,7 +55,9 @@
       <b>Cloud, Security & Automation</b><br/><br/>
       <img src="https://img.shields.io/badge/AWS-2e3440?style=flat-square&logo=icloud&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Terraform-2e3440?style=flat-square&logo=terraform&logoColor=88c0d0" />
+      <img src="https://img.shields.io/badge/Vault-2e3440?style=flat-square&logo=vault&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Docker-2e3440?style=flat-square&logo=docker&logoColor=88c0d0" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2e3440?style=flat-square&logo=githubactions&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Nginx-2e3440?style=flat-square&logo=nginx&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Linux-2e3440?style=flat-square&logo=linux&logoColor=88c0d0" />
       <img src="https://img.shields.io/badge/Jenkins-2e3440?style=flat-square&logo=jenkins&logoColor=88c0d0" />
@@ -71,4 +75,10 @@
   <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RAgredaIpar&theme=nord_dark" width="48%" alt="Nord Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RAgredaIpar&theme=nord_dark" width="48%" alt="Nord Languages" />
+  <br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RAgredaIpar/RAgredaIpar/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RAgredaIpar/RAgredaIpar/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/RAgredaIpar/RAgredaIpar/output/github-contribution-grid-snake-dark.svg" width="98%" />
+  </picture>
 </div>
